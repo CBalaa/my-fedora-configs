@@ -1,0 +1,198 @@
+config_version = 20
+
+[audio]
+sound_theme = "ocean"
+
+[backdrop]
+enabled = true
+
+[bar.default]
+background_opacity = 0.669999985024333
+center = [ "date", "clock" ]
+end = [ "network", "volume", "battery" ]
+margin_ends = "34%"
+reserve_space = false
+smart_auto_hide = true
+start = [ "launcher", "tray" ]
+thickness = 30
+
+    [bar.default.dead_zone.actions]
+    left = "none"
+
+[control_center]
+hidden_tabs = [ "media", "weather" ]
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "mic_mute"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+    [[control_center.shortcuts]]
+    type = "power_profile"
+
+    [[control_center.shortcuts]]
+    type = "clipboard"
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000002", "desktop-widget-0000000000000003" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 160.0
+    cy = 165.71780395507812
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.053295999765396118
+    type = "remo/noctes:note"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+        key = "nota-2"
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 766.109130859375
+    cy = 259.70339965820312
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = -0.039790000766515732
+    type = "remo/noctes:note"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background = false
+        key = "nota-1"
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+background_opacity = 0.79999998211860657
+border_width = 0.5
+filter_order = []
+
+[osd.kinds]
+nightlight = false
+
+[plugin_settings."icefish/phone-connect"]
+language = "zh-Hans"
+
+[plugins]
+enabled = []
+
+[shell]
+avatar_path = "{{ .chezmoi.homeDir }}/Pictures/微信图片_20261127063608_7_14.png"
+niri_overview_type_to_launch_enabled = true
+screen_time_enabled = true
+
+    [shell.launcher]
+    app_grid = true
+    default_view = "all"
+    pinned = [
+        "org.mozilla.firefox",
+        "wechat",
+        "Clash Verge",
+        "com.microsoft.VSCode",
+        "onlyoffice-desktopeditors",
+        "bytedance-feishu",
+        "com.dingtalk.DingTalk",
+        "com.tencent.wemeet",
+        "horizon-launcher",
+        "com.toolstack.Folio",
+        "it.mijorus.gearlever",
+        "org.kde.discover",
+        "org.b3log.siyuan"
+    ]
+    search_position = "top"
+    width = 1100
+
+[theme]
+builtin = "Dracula"
+mode = "auto"
+source = "wallpaper"
+terminal_colors = "standard"
+wallpaper_scheme = "soft"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "niri" ]
+    community_ids = [ "fcitx5" ]
+
+[wallpaper]
+directory_dark = "{{ .chezmoi.homeDir }}/Pictures/Wallpapers/dark"
+directory_light = "{{ .chezmoi.homeDir }}/Pictures/Wallpapers/light"
+fill_mode = "center"
+transition_duration = 1400
+
+    [wallpaper.automation]
+    enabled = true
+
+    [wallpaper.default]
+    path = "{{ .chezmoi.homeDir }}/Pictures/Wallpapers/dark/local-140-69aa3969e7.jpeg"
+
+    [wallpaper.last]
+    path = "{{ .chezmoi.homeDir }}/Pictures/Wallpapers/dark/local-140-69aa3969e7.jpeg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "{{ .chezmoi.homeDir }}/Pictures/Wallpapers/dark/local-140-69aa3969e7.jpeg"
+
+[widget.active_window]
+max_length = 160
+title_scroll = "on_hover"
+
+[widget.date]
+format = "{:%b%d日}"

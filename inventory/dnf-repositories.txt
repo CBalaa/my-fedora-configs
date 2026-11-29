@@ -1,0 +1,9 @@
+repo id                                      repo name
+copr:copr.fedorainfracloud.org:atim:starship Copr repo for starship owned by atim
+fedora                                       Fedora 45 - x86_64
+fedora-cisco-openh264                        Fedora 45 openh264 (From Cisco) - x86_64
+rpmfusion-free                               RPM Fusion for Fedora 45 - Free
+rpmfusion-free-updates                       RPM Fusion for Fedora 45 - Free - Updates
+rpmfusion-nonfree                            RPM Fusion for Fedora 45 - Nonfree
+rpmfusion-nonfree-updates                    RPM Fusion for Fedora 45 - Nonfree - Updates
+updates                                      Fedora 45 - x86_64 - Updates

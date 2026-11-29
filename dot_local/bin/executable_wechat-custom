@@ -1,0 +1,5 @@
+#!/bin/sh
+
+export FONTCONFIG_FILE="$HOME/.config/wechat-fonts.conf"
+
+exec /usr/bin/wechat "$@"

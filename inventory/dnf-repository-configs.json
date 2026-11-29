@@ -1,0 +1,381 @@
+[
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/fedora-cisco-openh264.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora-cisco-openh264",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever openh264 (From Cisco) - $basearch",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-cisco-openh264.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora-cisco-openh264-debuginfo",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever openh264 (From Cisco) - $basearch - Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-cisco-openh264.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora-cisco-openh264-source",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever openh264 (From Cisco) - $basearch - Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates-testing",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch - Test Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates-testing-debuginfo",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch - Test Updates Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates-testing-source",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - Test Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch - Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates-debuginfo",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch - Updates - Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "updates-source",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/fedora.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora-debuginfo",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - $basearch - Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/fedora.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-fedora-$releasever-$basearch",
+    "id": "fedora-source",
+    "metalink": "https://mirrors.fedoraproject.org/metalink",
+    "name": "Fedora $releasever - Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "baseurl": "https://dl.google.com/linux/chrome/rpm/stable/x86_64",
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/google-chrome.repo",
+    "gpgcheck": "1",
+    "gpgkey": "https://dl.google.com/linux/linux_signing_key.pub",
+    "id": "google-chrome",
+    "name": "google-chrome"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates-testing",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Test Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates-testing-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Test Updates Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates-testing-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Test Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Updates Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-updates-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-free.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-free-fedora-$releasever",
+    "id": "rpmfusion-free-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Free - Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-nvidia-driver.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-nvidia-driver",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - NVIDIA Driver",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-nvidia-driver.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-nvidia-driver-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - NVIDIA Driver Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-nvidia-driver.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-nvidia-driver-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - NVIDIA Driver Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-steam.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-steam",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Steam",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-steam.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-steam-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Steam Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-steam.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-steam-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Steam Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates-testing",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Test Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates-testing-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Test Updates Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates-testing.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates-testing-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Test Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Updates",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Updates Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree-updates.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-updates-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Updates Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "1",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-debuginfo",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Debug",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "enabled": "0",
+    "file": "/usr/share/dnf5/repos.d/rpmfusion-nonfree.repo",
+    "gpgcheck": "1",
+    "gpgkey": "file:///usr/share/pki/rpm-gpg/RPM-GPG-KEY-rpmfusion-nonfree-fedora-$releasever",
+    "id": "rpmfusion-nonfree-source",
+    "metalink": "https://mirrors.rpmfusion.org/metalink",
+    "name": "RPM Fusion for Fedora $releasever - Nonfree - Source",
+    "repo_gpgcheck": "0"
+  },
+  {
+    "baseurl": "https://download.copr.fedorainfracloud.org/results/atim/starship/fedora-$releasever-$basearch/",
+    "enabled": "1",
+    "file": "/etc/yum.repos.d/_copr:copr.fedorainfracloud.org:atim:starship.repo",
+    "gpgcheck": "1",
+    "gpgkey": "https://download.copr.fedorainfracloud.org/results/atim/starship/pubkey.gpg",
+    "id": "copr:copr.fedorainfracloud.org:atim:starship",
+    "name": "Copr repo for starship owned by atim",
+    "repo_gpgcheck": "0"
+  }
+]

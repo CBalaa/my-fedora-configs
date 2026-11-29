@@ -1,0 +1,89 @@
+
+{
+    "layer": "top",
+    "position": "top",
+    "exclusive": false,
+    "passthrough": false,
+    "height": 36,
+    "margin-top": 8,
+    "margin-left": 16,
+    "margin-right": 16,
+    "spacing": 6,
+    "start_hidden": false,
+    "on-sigusr1": "toggle",
+
+    "modules-left": [
+        "custom/launcher",
+        "niri/workspaces"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "cpu",
+        "memory",
+        "network",
+        "pulseaudio",
+        "backlight",
+        "battery",
+        "tray"
+    ],
+
+    "custom/launcher": {
+        "format": "应用",
+        "on-click": "fuzzel",
+        "tooltip": false
+    },
+
+    "niri/workspaces": {
+        "format": "{value}"
+    },
+
+    "clock": {
+        "format": "{:%m/%d  %H:%M}",
+        "tooltip-format": "{:%Y-%m-%d %A}"
+    },
+
+    "cpu": {
+        "format": "CPU {usage}%",
+        "interval": 5
+    },
+
+    "memory": {
+        "format": "RAM {}%",
+        "interval": 5
+    },
+
+    "network": {
+        "format-wifi": "{essid} {signalStrength}%",
+        "format-ethernet": "LAN",
+        "format-disconnected": "未连接"
+    },
+
+    "pulseaudio": {
+        "format": "音量 {volume}%",
+        "format-muted": "静音",
+        "scroll-step": 5,
+        "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+    },
+
+    "backlight": {
+        "format": "亮度 {percent}%"
+    },
+
+    "battery": {
+        "format": "电量 {capacity}%",
+        "format-charging": "充电 {capacity}%",
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 10
+    }
+}

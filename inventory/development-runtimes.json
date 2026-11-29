@@ -1,0 +1,896 @@
+{
+  "conda": [
+    {
+      "name": "base",
+      "packages": [
+        {
+          "build": "main",
+          "name": "_libgcc_mutex",
+          "version": "0.1"
+        },
+        {
+          "build": "52_gnu",
+          "name": "_openmp_mutex",
+          "version": "5.1"
+        },
+        {
+          "build": "pyhb46e38b_100",
+          "name": "anaconda-anon-usage",
+          "version": "0.8.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "anaconda-auth",
+          "version": "0.15.3"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "anaconda-channel-guide",
+          "version": "0.2.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "anaconda-cli-base",
+          "version": "0.9.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "anaconda-opentelemetry",
+          "version": "1.3.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "annotated-doc",
+          "version": "0.0.5"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "annotated-types",
+          "version": "0.7.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "anyio",
+          "version": "4.15.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "archspec",
+          "version": "0.2.6"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "boltons",
+          "version": "26.2.0"
+        },
+        {
+          "build": "py314h7354ed3_0",
+          "name": "brotlicffi",
+          "version": "1.2.1.0"
+        },
+        {
+          "build": "h5eee18b_6",
+          "name": "bzip2",
+          "version": "1.0.8"
+        },
+        {
+          "build": "hd44998d_0",
+          "name": "c-ares",
+          "version": "1.34.8"
+        },
+        {
+          "build": "h59cdc77_1",
+          "name": "ca-certificates",
+          "version": "2026.10.20"
+        },
+        {
+          "build": "pyhd3eb1b0_1",
+          "name": "certifi",
+          "version": "2026.10.23"
+        },
+        {
+          "build": "py314h3b52fac_0",
+          "name": "cffi",
+          "version": "2.1.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "charset-normalizer",
+          "version": "3.5.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "click",
+          "version": "8.5.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda",
+          "version": "26.9.4"
+        },
+        {
+          "build": "pyhd3eb1b0_0",
+          "name": "conda-anaconda-telemetry",
+          "version": "0.4.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-anaconda-tos",
+          "version": "0.3.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-content-trust",
+          "version": "0.3.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-index",
+          "version": "0.13.0"
+        },
+        {
+          "build": "pyh3785b3c_0",
+          "name": "conda-libmamba-solver",
+          "version": "26.10.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-lockfiles",
+          "version": "0.2.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-package-handling",
+          "version": "2.6.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-package-streaming",
+          "version": "0.13.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-pypi",
+          "version": "0.13.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-rattler-solver",
+          "version": "26.10.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "conda-self",
+          "version": "0.3.0"
+        },
+        {
+          "build": "h24d9097_0",
+          "name": "cpp-expected",
+          "version": "1.3.1"
+        },
+        {
+          "build": "py314hef7b95b_0",
+          "name": "cryptography",
+          "version": "50.0.0"
+        },
+        {
+          "build": "h5bd4931_0",
+          "name": "dbus",
+          "version": "1.16.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "distro",
+          "version": "1.9.0"
+        },
+        {
+          "build": "h7354ed3_0",
+          "name": "expat",
+          "version": "2.10.0"
+        },
+        {
+          "build": "h44f220b_0",
+          "name": "fmt",
+          "version": "12.1.0"
+        },
+        {
+          "build": "py314h47b2149_0",
+          "name": "frozendict",
+          "version": "2.4.7"
+        },
+        {
+          "build": "h92eb808_0",
+          "name": "gettext",
+          "version": "0.25.1"
+        },
+        {
+          "build": "h6a67909_0",
+          "name": "gettext-tools",
+          "version": "0.25.1"
+        },
+        {
+          "build": "py314h41a7059_0",
+          "name": "googleapis-common-protos",
+          "version": "1.75.5"
+        },
+        {
+          "build": "py314h1a2b75e_0",
+          "name": "grpcio",
+          "version": "1.85.1"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "httpcore",
+          "version": "1.0.9"
+        },
+        {
+          "build": "py314h06a4308_2",
+          "name": "httpx",
+          "version": "0.28.1"
+        },
+        {
+          "build": "h53478e7_1",
+          "name": "icu",
+          "version": "78.3"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "idna",
+          "version": "3.20"
+        },
+        {
+          "build": "hbcba0ee_0",
+          "name": "jansson",
+          "version": "2.15.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "jaraco.classes",
+          "version": "3.4.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "jaraco.context",
+          "version": "6.1.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "jaraco.functools",
+          "version": "4.4.0"
+        },
+        {
+          "build": "pyhd3eb1b0_0",
+          "name": "jeepney",
+          "version": "0.7.1"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "jinja2",
+          "version": "3.1.6"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "keyring",
+          "version": "25.7.0"
+        },
+        {
+          "build": "h9e0c5a2_3",
+          "name": "ld_impl_linux-64",
+          "version": "2.44"
+        },
+        {
+          "build": "cxx17_h459b208_1",
+          "name": "libabseil",
+          "version": "20260526.0"
+        },
+        {
+          "build": "h54a5bc8_1",
+          "name": "libarchive",
+          "version": "3.8.8"
+        },
+        {
+          "build": "hf2ab22a_0",
+          "name": "libasprintf",
+          "version": "0.25.1"
+        },
+        {
+          "build": "hf2ab22a_0",
+          "name": "libasprintf-devel",
+          "version": "0.25.1"
+        },
+        {
+          "build": "hd9d9df0_1",
+          "name": "libbrotlicommon",
+          "version": "1.2.1"
+        },
+        {
+          "build": "h00a96f0_1",
+          "name": "libbrotlidec",
+          "version": "1.2.1"
+        },
+        {
+          "build": "h32027a1_1",
+          "name": "libbrotlienc",
+          "version": "1.2.1"
+        },
+        {
+          "build": "hd8fa685_0",
+          "name": "libcurl",
+          "version": "8.23.0"
+        },
+        {
+          "build": "h7f8727e_1",
+          "name": "libev",
+          "version": "4.33"
+        },
+        {
+          "build": "h7354ed3_0",
+          "name": "libexpat",
+          "version": "2.10.0"
+        },
+        {
+          "build": "h06d3fd0_3",
+          "name": "libffi",
+          "version": "3.4.8"
+        },
+        {
+          "build": "h69a1729_8",
+          "name": "libgcc",
+          "version": "15.2.0"
+        },
+        {
+          "build": "h166f726_8",
+          "name": "libgcc-ng",
+          "version": "15.2.0"
+        },
+        {
+          "build": "hf2ab22a_0",
+          "name": "libgettextpo",
+          "version": "0.25.1"
+        },
+        {
+          "build": "hf2ab22a_0",
+          "name": "libgettextpo-devel",
+          "version": "0.25.1"
+        },
+        {
+          "build": "h5409774_0",
+          "name": "libgrpc",
+          "version": "1.85.1"
+        },
+        {
+          "build": "h75a1612_0",
+          "name": "libiconv",
+          "version": "1.18"
+        },
+        {
+          "build": "hf80d704_0",
+          "name": "libidn2",
+          "version": "2.3.8"
+        },
+        {
+          "build": "hbd13c29_0",
+          "name": "libkrb5",
+          "version": "1.22.2"
+        },
+        {
+          "build": "h195b0b8_7",
+          "name": "libmamba",
+          "version": "2.3.2"
+        },
+        {
+          "build": "py314h55b82f1_7",
+          "name": "libmambapy",
+          "version": "2.3.2"
+        },
+        {
+          "build": "h47b2149_0",
+          "name": "libmpdec",
+          "version": "4.0.1"
+        },
+        {
+          "build": "h8214106_1",
+          "name": "libnghttp2",
+          "version": "1.69.0"
+        },
+        {
+          "build": "h8a8b077_1",
+          "name": "libprotobuf",
+          "version": "7.35.1"
+        },
+        {
+          "build": "h7354ed3_2",
+          "name": "libre2-11",
+          "version": "2025.11.05"
+        },
+        {
+          "build": "hd09ad50_2",
+          "name": "libsolv",
+          "version": "0.7.39"
+        },
+        {
+          "build": "hfbabe93_2",
+          "name": "libssh2",
+          "version": "1.11.1"
+        },
+        {
+          "build": "h39759b7_8",
+          "name": "libstdcxx",
+          "version": "15.2.0"
+        },
+        {
+          "build": "hc03a8fd_8",
+          "name": "libstdcxx-ng",
+          "version": "15.2.0"
+        },
+        {
+          "build": "h34b0ebb_0",
+          "name": "libunistring",
+          "version": "1.4.2"
+        },
+        {
+          "build": "h5eee18b_0",
+          "name": "libuuid",
+          "version": "1.41.5"
+        },
+        {
+          "build": "h9b100fa_0",
+          "name": "libxcb",
+          "version": "1.17.0"
+        },
+        {
+          "build": "h00c5e6d_0",
+          "name": "libxml2",
+          "version": "2.15.4"
+        },
+        {
+          "build": "h47b2149_0",
+          "name": "libzlib",
+          "version": "1.3.2"
+        },
+        {
+          "build": "hfe55579_0",
+          "name": "lmdb",
+          "version": "1.0.0"
+        },
+        {
+          "build": "h7354ed3_5",
+          "name": "lz4-c",
+          "version": "1.9.4"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "markdown-it-py",
+          "version": "4.2.0"
+        },
+        {
+          "build": "py314h47b2149_0",
+          "name": "markupsafe",
+          "version": "3.0.3"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "mdurl",
+          "version": "0.1.2"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "menuinst",
+          "version": "2.5.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "more-itertools",
+          "version": "11.2.1"
+        },
+        {
+          "build": "py314h7354ed3_0",
+          "name": "msgpack-python",
+          "version": "1.2.4"
+        },
+        {
+          "build": "hfaaeb4e_0",
+          "name": "ncurses",
+          "version": "6.6"
+        },
+        {
+          "build": "h7354ed3_1",
+          "name": "nlohmann_json",
+          "version": "3.12.0"
+        },
+        {
+          "build": "h1b28b03_0",
+          "name": "openssl",
+          "version": "3.5.9"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "opentelemetry-api",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-exporter-otlp-proto-common",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-exporter-otlp-proto-grpc",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-exporter-otlp-proto-http",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-proto",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-sdk",
+          "version": "1.43.0"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "opentelemetry-semantic-conventions",
+          "version": "0.64b0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "packaging",
+          "version": "26.3"
+        },
+        {
+          "build": "h9438ae6_0",
+          "name": "pcre2",
+          "version": "10.49"
+        },
+        {
+          "build": "pyh0d26453_0",
+          "name": "pip",
+          "version": "26.2.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pkce",
+          "version": "1.0.3"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "platformdirs",
+          "version": "4.14.4"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pluggy",
+          "version": "1.7.0"
+        },
+        {
+          "build": "py314h7354ed3_0",
+          "name": "protobuf",
+          "version": "7.35.1"
+        },
+        {
+          "build": "h47b2149_2",
+          "name": "pthread-stubs",
+          "version": "0.3"
+        },
+        {
+          "build": "py314hef7b95b_0",
+          "name": "py-rattler",
+          "version": "0.28.1"
+        },
+        {
+          "build": "hd3eb1b0_0",
+          "name": "pybind11-abi",
+          "version": "5"
+        },
+        {
+          "build": "py314h5eee18b_2",
+          "name": "pycosat",
+          "version": "0.6.6"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pycparser",
+          "version": "3.11"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pydantic",
+          "version": "2.14.1"
+        },
+        {
+          "build": "py314h553a12c_0",
+          "name": "pydantic-core",
+          "version": "2.50.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pydantic-settings",
+          "version": "2.14.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pygments",
+          "version": "2.21.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pyjwt",
+          "version": "2.15.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "pyproject_hooks",
+          "version": "1.3.3"
+        },
+        {
+          "build": "py314h06a4308_2",
+          "name": "pysocks",
+          "version": "1.7.1"
+        },
+        {
+          "build": "h4c9324e_100_cp314",
+          "name": "python",
+          "version": "3.14.10"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "python-build",
+          "version": "1.6.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "python-dotenv",
+          "version": "1.2.2"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "python-installer",
+          "version": "1.1.0"
+        },
+        {
+          "build": "5_cp314",
+          "name": "python_abi",
+          "version": "3.14"
+        },
+        {
+          "build": "h71b5c5c_2",
+          "name": "re2",
+          "version": "2025.11.05"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "readchar",
+          "version": "4.2.2"
+        },
+        {
+          "build": "hc2a1206_0",
+          "name": "readline",
+          "version": "8.3"
+        },
+        {
+          "build": "h7bdf020_0",
+          "name": "reproc",
+          "version": "14.2.7"
+        },
+        {
+          "build": "h7bdf020_0",
+          "name": "reproc-cpp",
+          "version": "14.2.7"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "requests",
+          "version": "2.34.2"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "rich",
+          "version": "15.0.0"
+        },
+        {
+          "build": "py314h4aee224_0",
+          "name": "ruamel.yaml",
+          "version": "0.18.16"
+        },
+        {
+          "build": "py314h4aee224_0",
+          "name": "ruamel.yaml.clib",
+          "version": "0.2.14"
+        },
+        {
+          "build": "py314h3e8c6aa_0",
+          "name": "secretstorage",
+          "version": "3.5.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "semver",
+          "version": "3.1.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "setuptools",
+          "version": "84.2.1"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "shellingham",
+          "version": "1.5.4"
+        },
+        {
+          "build": "h363ae44_0",
+          "name": "simdjson",
+          "version": "4.6.4"
+        },
+        {
+          "build": "h795bf6d_0",
+          "name": "sqlite",
+          "version": "3.53.4"
+        },
+        {
+          "build": "h3840b71_1",
+          "name": "tk",
+          "version": "9.0.4"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "tomli",
+          "version": "2.5.0"
+        },
+        {
+          "build": "pyhd3eb1b0_0",
+          "name": "tomli-w",
+          "version": "1.2.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "tomlkit",
+          "version": "0.15.2"
+        },
+        {
+          "build": "py314h6fa48dc_0",
+          "name": "tqdm",
+          "version": "4.70.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "truststore",
+          "version": "0.10.5"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "typer",
+          "version": "0.27.3"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "typing-extensions",
+          "version": "4.16.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "typing-inspection",
+          "version": "0.4.4"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        },
+        {
+          "build": "he532380_0",
+          "name": "tzdata",
+          "version": "2026c"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "unearth",
+          "version": "0.18.2"
+        },
+        {
+          "build": "py314h06a4308_1",
+          "name": "urllib3",
+          "version": "2.8.0"
+        },
+        {
+          "build": "py314h06a4308_0",
+          "name": "wheel",
+          "version": "0.48.0"
+        },
+        {
+          "build": "h65de747_0",
+          "name": "xorg-libx11",
+          "version": "1.8.14"
+        },
+        {
+          "build": "h9b100fa_0",
+          "name": "xorg-libxau",
+          "version": "1.0.12"
+        },
+        {
+          "build": "h9b100fa_0",
+          "name": "xorg-libxdmcp",
+          "version": "1.1.5"
+        },
+        {
+          "build": "h47b2149_0",
+          "name": "xorg-xorgproto",
+          "version": "2025.1"
+        },
+        {
+          "build": "h140a991_0",
+          "name": "xz",
+          "version": "5.8.4"
+        },
+        {
+          "build": "he852c71_1",
+          "name": "yaml-cpp",
+          "version": "0.9.0"
+        },
+        {
+          "build": "h47b2149_0",
+          "name": "zlib",
+          "version": "1.3.2"
+        },
+        {
+          "build": "h11fc155_0",
+          "name": "zstd",
+          "version": "1.5.7"
+        }
+      ]
+    },
+    {
+      "name": "niri",
+      "packages": []
+    }
+  ],
+  "note": "Only package names and versions/builds are recorded; credentials, private source URLs, pip-only packages, and environment variables are excluded.",
+  "nvm": [
+    {
+      "global_packages": [
+        {
+          "name": "@moonshot-ai/kimi-code",
+          "version": "2.8.1"
+        },
+        {
+          "name": "@openai/codex",
+          "version": "0.172.0"
+        },
+        {
+          "name": "npm",
+          "version": "11.20.0"
+        }
+      ],
+      "node_version": "26.13.1"
+    }
+  ],
+  "vscode_extensions": [
+    {
+      "id": "kdl-org.kdl",
+      "version": "2.1.3"
+    },
+    {
+      "id": "ms-vscode-remote.remote-ssh",
+      "version": "0.128.0"
+    },
+    {
+      "id": "ms-vscode-remote.remote-ssh-edit",
+      "version": "0.87.0"
+    },
+    {
+      "id": "ms-vscode.remote-explorer",
+      "version": "0.5.0"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+    "workbench.colorTheme": "Quiet Light",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "editor.inlineSuggest.edits.allowCodeShifting": "never",
+    "editor.inlineSuggest.edits.renderSideBySide": "never",
+    "security.workspace.trust.untrustedFiles": "open"
+}

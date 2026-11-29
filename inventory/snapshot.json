@@ -1,0 +1,14 @@
+{
+  "captured_at_utc": "2026-11-29T13:56:53.456143+00:00",
+  "collection_errors": [],
+  "counts": {
+    "conda_environments": 2,
+    "desktop_review_count": 36,
+    "flatpak_apps": 3,
+    "nvm_environments": 1,
+    "rpm_count": 2431,
+    "userinstalled_name_count": 409,
+    "vscode_extensions": 4
+  },
+  "scope": "Read-only local inventories; package archives and personal application data are not included."
+}

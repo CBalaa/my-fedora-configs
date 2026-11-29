@@ -1,0 +1,4 @@
+application	origin	branch	version	arch	installation	commit
+com.dingtalk.DingTalk	flathub	stable	9.0.0.261125002	x86_64	system	da787554f0f734fa7e9e5b5b59e509398807df8f6286008ce6d6a497f46eb3cd
+com.tencent.wemeet	flathub	stable	3.26.10.401	x86_64	system	45611f64d8a591858e5bc81f64eb024d5e4d06e534f6c537280177ea63b3e845
+it.mijorus.gearlever	flathub	stable	4.6.2	x86_64	system	76f4b07aefffc823b3605f9ce11fb9bb9b8beb36e6082ad390408bc7ec778835

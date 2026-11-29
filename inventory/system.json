@@ -1,0 +1,25 @@
+{
+  "architecture": "x86_64",
+  "cpu_models": [
+    "AMD Ryzen 7 5800H with Radeon Graphics"
+  ],
+  "desktop": "niri",
+  "kernel": "7.3.6-300.fc45.x86_64",
+  "os": {
+    "ID": "fedora",
+    "NAME": "Fedora Linux",
+    "PRETTY_NAME": "Fedora Linux 45 (KDE Plasma Desktop Edition)",
+    "VARIANT": "KDE Plasma Desktop Edition",
+    "VARIANT_ID": "kde",
+    "VERSION": "45 (KDE Plasma Desktop Edition)",
+    "VERSION_ID": "45"
+  },
+  "pci_display_network_audio": [
+    "01:00.0 VGA compatible controller: NVIDIA Corporation GA107BM [GeForce RTX 3050 Mobile] (rev a1)",
+    "01:00.1 Audio device: NVIDIA Corporation GA107 High Definition Audio Controller (rev a1)",
+    "04:00.0 Network controller: MEDIATEK Corp. MT7921 802.11ax PCIe Wireless Network Adapter [Filogic 330]",
+    "05:00.0 VGA compatible controller: Advanced Micro Devices, Inc. [AMD/ATI] Cezanne [Radeon Vega Series / Radeon Vega Mobile Series] (rev c5)",
+    "05:00.6 Audio device: Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller"
+  ],
+  "session_type": "wayland"
+}

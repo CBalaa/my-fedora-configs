@@ -1,0 +1,41 @@
+{
+  "local_programs": [
+    {
+      "binary_archived": false,
+      "name": "horizon-launcher",
+      "sha256": "713c81f761e2548548f38aa37cf120a32c69e3e561158c09cb1214257cf7723a",
+      "size": 91826888,
+      "version": "unknown; not executed"
+    },
+    {
+      "binary_archived": false,
+      "name": "rime-llm-config",
+      "sha256": "6e0768cd0cec45fbb22acb230fbce418bfe435e1055d6138f5ba3c375a657e16",
+      "size": 191702,
+      "version": "unknown; not executed"
+    },
+    {
+      "binary_archived": false,
+      "name": "wechat-custom",
+      "sha256": "9edaf07e88820f1d926fc68d07cdaeb0d3b15600b428c9f8c2e2aab1c1bb8137",
+      "size": 94,
+      "version": "unknown; not executed"
+    }
+  ],
+  "opt_directories": [
+    "SiYuan",
+    "bytedance",
+    "onlyoffice",
+    "wechat"
+  ],
+  "source_projects": [
+    {
+      "branch": "feat/overview-zoom-shm-v26.04",
+      "commit": "e44d335fe8728a21badc01ef6577518ab819e8e2",
+      "dirty": false,
+      "note": "Local changes are not archived. If dirty, review and preserve a patch separately.",
+      "project": "niri",
+      "remote": "https://github.com/CBalaa/niri.git"
+    }
+  ]
+}
