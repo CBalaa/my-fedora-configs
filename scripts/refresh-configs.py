@@ -18,6 +18,12 @@ CONFIGS = [
     ".config/fcitx5/config", ".config/fcitx5/profile",
     ".config/fcitx5/conf/classicui.conf", ".config/fcitx5/conf/pinyin.conf",
     ".config/fcitx5/conf/punctuation.conf", ".config/fcitx5/conf/notifications.conf",
+    # Rime uses its own configuration; fcitx5/conf/pinyin.conf is a separate IME.
+    ".local/share/fcitx5/rime/default.custom.yaml",
+    ".local/share/fcitx5/rime/rime_ice.custom.yaml",
+    ".local/share/fcitx5/rime/double_pinyin_flypy.custom.yaml",
+    ".local/share/fcitx5/rime/rime.lua",
+    ".local/share/fcitx5/rime/lua/llm_translator.lua",
     ".config/fontconfig/fonts.conf", ".config/kdeglobals",
     ".config/xsettingsd/xsettingsd.conf", ".config/mimeapps.list",
     ".config/wechat-fonts.conf", ".local/bin/wechat-custom",

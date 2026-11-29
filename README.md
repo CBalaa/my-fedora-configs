@@ -8,6 +8,7 @@
 - Noctalia 桌面设置、初始化标记、自定义 Fcitx5 主题生成模板；保留显示器 `eDP-1` 的布局记录。
 - Waybar、Fuzzel、Kitty、Alacritty、Starship 和 Bash 配置。
 - Fcitx5 输入法偏好、当前 Noctalia 输入法主题、Fontconfig、GTK 3/4、KDE 通用外观和 XSettings。
+- 中州韵（Rime）的 `default.custom.yaml`、`rime_ice.custom.yaml`、`double_pinyin_flypy.custom.yaml`，以及它们引用的 `rime.lua` 和 `lua/llm_translator.lua`。
 - 默认应用关联、微信字体配置与启动包装脚本、VS Code 设置与快捷键。
 - Noctalia 设置中当前引用的壁纸和头像，按原相对路径保存在 `Pictures/`；用户目录用 chezmoi 模板展开。
 - `inventory/`：RPM/Flatpak 版本、软件源、硬件型号、开发环境和扩展清单，以及单独导出的 GTK/GNOME 外观设置。详见 [清单说明](inventory/README.md)。
@@ -32,6 +33,8 @@ git diff
 ```
 
 第一个脚本按明确的文件列表更新配置、当前引用的图片和 dconf 外观导出，重新生成可迁移的用户路径模板；第二个脚本更新软件清单。它们不会执行 `chezmoi apply`，也不会提交或推送。Noctalia 运行时可能自动更换壁纸、主题或写入设置，这些后续变化需要再次刷新。
+
+微信字体配置 `~/.config/wechat-fonts.conf` 和上述中州韵配置均已加入刷新列表，修改后运行 `python3 scripts/refresh-configs.py` 即可更新本地备份。`~/.config/fcitx5/conf/pinyin.conf` 是 Fcitx5 自带拼音配置，与中州韵的 YAML 配置分别备份。脚本只读取列表内的配置；新增加的配置文件需要先加入列表，不会自动发现。
 
 添加新的配置可以用 `chezmoi add ~/.config/某软件/某配置`，但应先确认文件没有登录信息。若希望刷新脚本也持续备份它，应将路径加入 `scripts/refresh-configs.py` 的 `CONFIGS` 列表。不要对现有 `.bashrc`、Noctalia settings 和微信 desktop 文件直接批量 `re-add`：它们的用户路径需要保留模板。
 
@@ -89,6 +92,7 @@ git push -u origin main
 - **硬件：** Noctalia 小组件和壁纸使用显示器名 `eDP-1`；用 `niri msg outputs` 核对新机输出名称、尺寸、缩放和坐标。GPU 驱动、NVIDIA 内核模块及 `gpu-wine` 的 GPU 编号按新硬件重新选择。
 - **软件：** 部分配置对应的软件当前未通过 RPM 安装，或者只是预留的配置；软件清单是对照记录，不会自动补齐。Niri 快捷键还用到 `playerctl`、`mark-shot` 等程序；启动项包含 Fcitx5、Noctalia、`ksecretd`、`wl-gammactl`，需要检查命令可用性。
 - **开发环境：** Bash 中的 Miniconda 用户路径已模板化，但 Miniconda 和 NVM 本体需要另行安装。环境包/全局包版本在 `inventory/development-runtimes.json`，它不是完整 lockfile，也不含 pip 独立安装包。
+- **中州韵：** 用户配置依赖雾凇拼音的原始方案、词典和 Lua 模块；上游版本见 `inventory/custom-software.json`。新机先安装 `fcitx5-rime`、`librime-lua` 和对应版本的雾凇拼音，再用 chezmoi 恢复用户配置，最后通过 Fcitx5 中州韵菜单执行“重新部署”。仅有用户 YAML 无法替代完整方案。AI 翻译插件代码已保存，独立的 `~/.config/rime-llm-translator/config.lua` 可能包含服务地址和密钥，需要单独恢复；学习词库、`build/` 编译缓存、`sync/` 同步副本均未加入仓库。
 - **图片：** 仅备份采集时 Noctalia 正在引用的图片，未复制整个 `~/Pictures/Wallpapers/`（约 248 MB）。如需保留全部自动轮换图片，请用移动硬盘或其他文件备份单独保存该目录，再恢复至新用户的相应目录。
 - **版本：** RPM NEVRA 和 Flatpak commit 能记录精确版本，但软件源不承诺永久保留旧包。本仓库没有离线安装包；必须严格回到相同版本时，应额外保存对应安装包及构建产物。
 

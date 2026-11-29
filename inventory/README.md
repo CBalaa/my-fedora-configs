@@ -12,11 +12,12 @@
 | `flatpak-apps.tsv` / `flatpak-remotes.tsv` | Flatpak 应用 ID、来源、分支、版本、架构、安装范围及完整 commit |
 | `system.json` | Fedora 版本、内核、CPU、GPU/音频/网卡型号；不记录主机名、序列号、UUID、MAC |
 | `development-runtimes.json` | NVM 各 Node 环境的全局包、Conda 各环境包版本、VS Code 扩展；不含 npm/Conda 登录信息及 pip 独立安装的包 |
-| `custom-software.json` | Niri 源码仓库、commit、分支，以及手动安装程序的 SHA-256 和大小 |
+| `custom-software.json` | Niri 和雾凇拼音源码仓库、commit、分支，以及手动安装程序的 SHA-256 和大小 |
 
 ## 当前机器的特殊软件
 
 - Niri 使用自行构建的 `26.04-3.mouse.navigation.shm.overviewzoom.fc45` RPM；Fedora 官方同名软件不一定具有这里的补丁。对应源码 commit、分支和工作树状态见 `custom-software.json`。本次工作树干净，因此没有额外的未提交 patch；更换机器前应确保该 commit 和构建方式仍可取得，或另外保存原 RPM。
+- 中州韵使用 `iDvel/rime-ice`（雾凇拼音）；上游版本随清单刷新记录在 `custom-software.json`。三个用户 YAML 和自定义 Lua 插件由 `refresh-configs.py` 单独备份；原始方案、词典和其余 Lua 模块从对应版本上游恢复，再执行中州韵“重新部署”。`dirty` 包含未跟踪的插件或备份副本，并不表示这些文件全部归档；凭据配置、编译缓存和学习词库继续排除。
 - 微信、飞书、思源、ONLYOFFICE、Clash Verge、VS Code 等 RPM 的完整版本已记录；名称和版本记录不等于已备份安装包。若版本已下架，需要另行归档可信安装包。
 - `~/.local/bin/horizon-launcher`、`rime-llm-config`、`wechat-custom` 的大小与 SHA-256 已记录，未自动执行它们来查询版本，也未把二进制、密钥或内部状态纳入 Git。需要时另行保存原程序或其公开下载/构建来源。
 - Flatpak commit 可用于对照或回退，但远程未承诺永久保留每个旧 commit。这里没有包含 Flatpak 应用数据或离线安装包。

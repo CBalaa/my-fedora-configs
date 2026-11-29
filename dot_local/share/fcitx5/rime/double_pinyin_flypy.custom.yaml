@@ -1,0 +1,16 @@
+patch:
+
+  # 1. 扩充允许输入的字符集：保留雾凇的辅码引导符 `，再允许分号与常用标点
+  "speller/alphabet": "zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA`;.,?'!:<>\\/"
+  # 2. 触发键处理器：截获 ;; 的第二个分号，把触发词从编码区拿掉并武装 AI 翻译
+  "engine/processors/@before 0": lua_processor@llm_processor
+  # 3. 将 Lua AI 脚本 (llm_translator) 插入到翻译器列表的第 0 位之前
+  "engine/translators/@before 0": lua_translator@llm_translator
+  # 4. 定义正则捕获规则：把输入当成不可分割的整体喂给 AI 脚本处理（允许分号）
+  "recognizer/patterns/llm_pinyin": "^[a-z][a-z.,?'!:<>;/\\\\]*$"
+  # 5. 告诉 Lua 侧当前是小鹤双拼：把双拼编码展开成全拼音节
+  "llm_translator/input_scheme": "flypy"
+  # 6. schema 级触发词覆盖全局触发键（vv 在小鹤里是 zhui，不能再用）
+  "llm_translator/trigger": ";;"
+  # 7. 停用薄荷方案的 25 码输入限制，允许连续输入长句
+  "codeLengthLimit_processor": null

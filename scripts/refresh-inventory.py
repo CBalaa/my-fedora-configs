@@ -204,15 +204,24 @@ def runtimes() -> dict:
 
 
 def custom_sources() -> None:
-    path = HOME / "gitprojects/niri"
-    git = ["git", "-C", str(path)]
     sources = []
-    if (path / ".git").exists():
-        status = command("Niri source worktree", [*git, "status", "--porcelain"])
-        remote = command("Niri source origin", [*git, "remote", "get-url", "origin"]).strip()
+    for project, path in (
+        ("niri", HOME / "gitprojects/niri"),
+        ("rime-ice", HOME / ".local/share/fcitx5/rime"),
+    ):
+        if not (path / ".git").exists():
+            continue
+        git = ["git", "-C", str(path)]
+        status = command(f"{project} source worktree", [*git, "status", "--porcelain"])
+        remote = command(f"{project} source origin", [*git, "remote", "get-url", "origin"]).strip()
         # Only preserve a credential-free GitHub URL, never arbitrary remote auth.
         match = re.fullmatch(r"(?:git@github\.com:|https://github\.com/)([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+?)(?:\.git)?", remote)
-        sources.append({"project": "niri", "remote": f"https://github.com/{match[1]}.git" if match else "[remote omitted]", "commit": command("Niri source commit", [*git, "rev-parse", "HEAD"]).strip(), "branch": command("Niri source branch", [*git, "branch", "--show-current"]).strip(), "dirty": bool(status), "note": "Local changes are not archived. If dirty, review and preserve a patch separately."})
+        note = "Local changes are not archived. If dirty, review and preserve a patch separately."
+        if project == "rime-ice":
+            note = ("User overrides and the custom Lua plugin are backed up by refresh-configs.py. "
+                    "Other local changes, backup files, build caches, sync data, user dictionaries "
+                    "and API credentials are excluded.")
+        sources.append({"project": project, "remote": f"https://github.com/{match[1]}.git" if match else "[remote omitted]", "commit": command(f"{project} source commit", [*git, "rev-parse", "HEAD"]).strip(), "branch": command(f"{project} source branch", [*git, "branch", "--show-current"]).strip(), "dirty": bool(status), "note": note})
     manual = []
     for name in ("horizon-launcher", "rime-llm-config", "wechat-custom"):
         path = HOME / ".local/bin" / name

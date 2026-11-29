@@ -36,6 +36,14 @@
       "note": "Local changes are not archived. If dirty, review and preserve a patch separately.",
       "project": "niri",
       "remote": "https://github.com/CBalaa/niri.git"
+    },
+    {
+      "branch": "main",
+      "commit": "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6",
+      "dirty": true,
+      "note": "User overrides and the custom Lua plugin are backed up by refresh-configs.py. Other local changes, backup files, build caches, sync data, user dictionaries and API credentials are excluded.",
+      "project": "rime-ice",
+      "remote": "https://github.com/iDvel/rime-ice.git"
     }
   ]
 }

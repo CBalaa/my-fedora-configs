@@ -1,0 +1,18 @@
+patch:
+  # 默认中文，并隐藏方案选单中的中英模式切换
+  "switches/@0/reset": 0
+  "switches/@0/states": null
+  # 1. 扩充允许输入的字符集：保留雾凇默认（含大写与辅码引导符 `），再允许在拼音中直接输入指定标点
+  "speller/alphabet": "zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA`.,?'!:<>\\/"
+  # 2. 触发键处理器：截获 vv 的第二个 v，把触发词从编码区拿掉并武装 AI 翻译
+  "engine/processors/@before 0": lua_processor@llm_processor
+  # 3. 将 Lua AI 脚本 (llm_translator) 插入到翻译器列表的第 0 位之前
+  "engine/translators/@before 0": lua_translator@llm_translator
+  # 4. 定义正则捕获规则：把输入当成不可分割的整体喂给 AI 脚本处理
+  "recognizer/patterns/llm_pinyin": "^[a-z][a-z.,?'!:<>/\\\\]*$"
+  "ascii_composer/switch_key":
+    Caps_Lock: noop
+    Shift_L: noop
+    Shift_R: noop
+    Control_L: noop
+    Control_R: noop
